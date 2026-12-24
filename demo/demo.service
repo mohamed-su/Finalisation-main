@@ -1,0 +1,14 @@
+[Unit]
+Description=Spring Boot Demo Application
+After=network.target
+
+[Service]
+User=oued
+WorkingDirectory=/opt/demo
+ExecStart=/usr/bin/java -jar /opt/demo/demo-0.0.1-SNAPSHOT.jar
+SuccessExitStatus=143
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

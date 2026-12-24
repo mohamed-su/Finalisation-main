@@ -1,0 +1,8 @@
+
+oued@oued:/opt/demo$ ls
+demo-0.0.1-SNAPSHOT.jar  logs  uploads ou se trouve le back
+oued@oued:/opt/demo$ sudo systemctl enable demo
+oued@oued:~$ sudo systemctl restart nginx
+oued@oued:~$ sudo systemctl status nginx
+oued@oued:~$sudo systemctl restart nginx
+oued@oued:~$ sudo systemctl statut nginx

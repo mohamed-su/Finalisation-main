@@ -1,0 +1,43 @@
+
+oued@oued:/opt/demo$ ls
+demo-0.0.1-SNAPSHOT.jar  logs  uploads ou se trouve le back
+oued@oued:/opt/demo$ sudo systemctl enable demo
+oued@oued:~$ sudo systemctl restart nginx
+oued@oued:~$ sudo systemctl status nginx
+oued@oued:~$sudo systemctl restart nginx
+oued@oued:~$ sudo systemctl statut nginx
+scp -r dist/* oued@IP_DU_SERVEUR:/var/www/front/
+scp target/demo-0.0.1-SNAPSHOT.jar oued@192.168.56.102:/opt/demo/
+sudo cp -r /home/oued/* /var/www/front/
+scp -r dist/* oued@192.168.56.102:/home/oued/ 
+sudo mkdir /var/www/frontend-clean
+LE vrai front:/var/www/frontend-clean/
+
+LES DOCUMENTS  dans l onglet president ne marche pas
+evaluation stcocke dans postgre corrige ce message dans l onglet president
+rapporteur2@comite-ethique.bf
+SIGNATURE DANS L ONGLET RAPPORTEUR NE MARCHE PAS
+ASSIGNE DATE DANS rapporteur ne marche pas
+FICHIERS SOUMIS DANS RAPPORT FINAL DE president ne arch pas et la signature et statut de paiement
+LA DECISION FINALE NE VIENS PLUS
+5864
+
+# Voir ce qui est dans ce dossier
+ls /var/www/comite-ethique/frontend/ | grep "index"
+
+# Copier le nouveau index.html là
+sudo cp /var/www/frontend-clean/index.html /var/www/comite-ethique/frontend/index.html
+
+# Copier les nouveaux assets
+sudo cp /var/www/frontend-clean/assets/index-CIRT56fu.js /var/www/comite-ethique/frontend/assets/
+sudo cp /var/www/frontend-clean/assets/index-BbVCrlBj.css /var/www/comite-ethique/frontend/assets/
+
+# Recharger Nginx
+sudo nginx -s reload
+
+
+N OUBLIONS DE VERIFIE SI LE FRON UTILISE LE BON INDEX
+chemin du jar qui tourne 
+# Voir quel JAR tourne
+ps aux | grep java | grep -v grep
+
